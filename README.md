@@ -9,7 +9,7 @@
 
 [Olist](https://olist.com/) connects small Brazilian sellers to large online stores. Using its public dataset of 99,441 orders across eight related tables, this project answers the questions an operations or growth team would ask: how the business is growing, what drives bad reviews, where deliveries fail, whether customers come back, and how concentrated revenue is. Every query is a standalone `.sql` file.
 
-📓 **[Notebook](notebooks/olist_sql_analysis.ipynb)** · 🌐 **[Notebook with all outputs (HTML)](reports/olist_sql_analysis.html)** · 🗂️ **[SQL queries](sql/)**
+ **[Notebook](notebooks/olist_sql_analysis.ipynb)** ·  **[Notebook with all outputs (HTML)](reports/olist_sql_analysis.html)** ·  **[SQL queries](sql/)**
 
 ---
 
